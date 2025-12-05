@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom styles */
+body { @apply bg-slate-50 text-slate-800; }
+.card { @apply bg-white rounded-2xl shadow-md p-4; }
+.btn-primary { @apply bg-brand-500 hover:bg-brand-700 text-white font-semibold py-2 px-4 rounded-lg; }
+.badge-normal { @apply text-sm px-2 py-1 rounded inline-block bg-green-50 text-green-700; }
+.badge-high { @apply text-sm px-2 py-1 rounded inline-block bg-yellow-50 text-amber-800; }
+.badge-critical { @apply text-sm px-2 py-1 rounded inline-block bg-red-50 text-red-700; }

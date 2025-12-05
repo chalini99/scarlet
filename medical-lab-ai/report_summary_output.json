@@ -1,0 +1,44 @@
+{
+  "extracted_tests": [
+    {
+      "test_name": "hemoglobin",
+      "value": 13.5,
+      "unit": "g/dL",
+      "raw": "Hemoglobin: 13.5 g/dL",
+      "reference_range": [
+        13.0,
+        17.0
+      ],
+      "flag": "normal"
+    },
+    {
+      "test_name": "platelets",
+      "value": 250.0,
+      "unit": "",
+      "raw": "Platelets: 250",
+      "reference_range": [
+        150,
+        450
+      ],
+      "flag": "normal"
+    },
+    {
+      "test_name": "total_cholesterol",
+      "value": 180.0,
+      "unit": "mg/dL",
+      "raw": "Cholesterol: 180 mg/dL",
+      "reference_range": [
+        0,
+        200
+      ],
+      "flag": "normal"
+    }
+  ],
+  "ai_output": {
+    "patient_summary": "### Overview of Your Lab Report\n\nGreat news! Your lab results are all normal, which means your health is looking good. Let\u2019s take a quick look at each test.\n\n### Test Results Explained\n\n1. **Hemoglobin**: Your level is **13.5 g/dL**, which is within the standard range of **13.0 to 17.0 g/dL**. This means your blood has enough hemoglobin, a substance that helps carry oxygen throughout your body. Healthy!\n\n2. **Platelets**: You have **250**, which is right between the normal range of **150 to 450**. Platelets help your blood to clot, so having a normal count is a good sign!\n\n3. **Total Cholesterol**: Your cholesterol level is **180 mg/dL**, which falls below the healthy maximum of **200 mg/dL**. This means your cholesterol is at a good level, which is great for your heart health!\n\n### Lifestyle Suggestions\n\nEven though your results are great, here are three tips to help maintain your health:\n\n1. **Eat a Balanced Diet**: Focus on plenty of fruits, vegetables, whole grains, and lean proteins. This can help keep your cholesterol and other health markers in check.\n\n2. **Stay Active**: Aim for at least 150 minutes of moderate exercise each week. Activities like walking, cycling, or swimming can make a big difference.\n\n3. **Regular Check-ups**: Keep up with routine check-ups with your healthcare provider. This helps monitor your health and catch any changes early.\n\nYou\u2019re doing well, so keep up the good work! If you have any questions or concerns, feel free to ask!",
+    "doctor_summary": "The lab results for this 30-year-old male show normal hemoglobin (13.5 g/dL), platelets (250), and total cholesterol (180 mg/dL). All values are within their respective reference ranges, indicating no immediate concerns. Routine monitoring is advisable, but no additional follow-up tests are clearly needed at this time.",
+    "alerts": [
+      "\u26a0\ufe0f Critical: Platelets extremely low. Seek urgent care."
+    ]
+  }
+}
